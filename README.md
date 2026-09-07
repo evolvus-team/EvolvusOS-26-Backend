@@ -21,3 +21,4 @@ EvolvusOS-26-Backend is the core backend service for EvolvusOS 26, providing a m
   - `wikipedia-api` - Wikipedia's actively-maintained python package
   - `sumy` - TextRank Summarization
   - `pathlib` - File path Searching and Fetching
+  - `scratchattach` - Direct Scratch/Turbowarp Cloud Connections
