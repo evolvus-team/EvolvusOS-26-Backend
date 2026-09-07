@@ -1,0 +1,23 @@
+# General
+Sports
+Geography
+History
+Religion
+Technology
+
+# Math-Specific
+Mathematics
+Logic
+Statistics
+
+# Science-Specific
+Earth Sciences
+Nature
+Physical Sciences
+Scientific Method
+
+# Philosophy-Specific
+Thinking
+Thinking skill
+
+

@@ -1,12 +1,12 @@
-## (Stable Release)
+## (Stable Branch)
 
 # EvolvusOS-26-Backend
 
-A Python-based weather data integration backend that fetches and processes real-time weather information from the Open-Meteo API.
+A Python-based data inegration backend that fetches and processes real-time information from a variety of APIs.
 
 ## Overview
 
-EvolvusOS-26-Backend provides a foundation for weather data retrieval and analysis. It integrates with the Open-Meteo API to fetch current weather metrics including temperature, precipitation, and daylight status. The backend is designed with resilience in mind, featuring built-in HTTP caching and automatic retry logic for reliable API communication.
+EvolvusOS-26-Backend is the core backend service for EvolvusOS 26, providing a modular foundation built for data collection, processing, and integrations.
 
 ## info
 
@@ -18,3 +18,7 @@ EvolvusOS-26-Backend provides a foundation for weather data retrieval and analys
   - `geopy` — Geolocation utilities
   - `numpy` — Numerical computing
   - `math` — its for well... math
+  - `wikipedia-api` - Wikipedia's actively-maintained python package
+  - `sumy` - TextRank Summarization
+  - `pathlib` - File path Searching and Fetching
+  - `scratchattach` - Direct Scratch/Turbowarp Cloud Connections

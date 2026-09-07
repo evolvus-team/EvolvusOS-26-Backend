@@ -1,0 +1,38 @@
+services:
+  evolvusos:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: evolvusos
+
+    # Automatically restart if the backend crashes
+    restart: unless-stopped
+
+    # Allow Portainer Console access
+    stdin_open: true
+    tty: true
+
+    environment:
+      TZ: America/Chicago
+      PYTHONUNBUFFERED: "1"
+      NLTK_DATA: /venv/nltk_data
+      SCRATCH_USERNAME: ${SCRATCH_USERNAME}
+      SCRATCH_SESSION_ID: ${SCRATCH_SESSION_ID}
+      PROJECT_ID: ${PROJECT_ID}
+
+    # Resource limits
+    mem_limit: 512m
+    cpus: "1.0"
+    pids_limit: 100
+
+    # Security hardening
+    security_opt:
+      - no-new-privileges:true
+
+    # Prevent logs from growing indefinitely
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
