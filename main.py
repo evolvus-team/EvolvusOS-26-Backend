@@ -9,7 +9,7 @@ from apis.weather import get_weather
 #WikipediaAPI
 from apis.wiki import get_wiki
 # PFP-Loader
-from apis.pfp import getPfp as fetch_pfp
+from apis.images import getPfp as fetch_pfp
 # Database/Cloud Account Management
 from accounts.accounts import create_account, get_account, compare_hashes, check_username, set_verified, get_save
 verification_attempts = {} # Dictionary to store verification attempts for each username
