@@ -2,6 +2,8 @@
 
 # General Imports
 import os
+import hashlib
+import base64
 
 # Cross-File Functions
 #WeatherAPI
@@ -260,7 +262,7 @@ def check_verification(username):
 @scratch_client.request
 def fetch_wiki_summary(page, length):
     print("Wiki summary request received successfully!")
-    print(f"Sent by: {scratch_client.get_requester()}")
+    print(f"Sent by: {generate_user_id(scratch_client.get_requester())}")
     summary = get_wiki(page, sentences=length)
     print("Successfully fetched wiki summary for " + page)
     return summary
@@ -268,11 +270,14 @@ def fetch_wiki_summary(page, length):
 @turbowarp_client.request
 def fetch_wiki_summary(page, length):
     print("Wiki summary request received successfully!")
-    print(f"Sent by: {turbowarp_client.get_requester()}")
+    print(f"Sent by: {generate_user_id(turbowarp_client.get_requester())}")
     summary = get_wiki(page, sentences=length)
     print("Successfully fetched wiki summary for " + page)
     return summary
 
+def generate_user_id(user):
+    output =  hashlib.sha256(user).hexdigest()[:12]
+    return output
 
 ## Backend Start
 @scratch_client.event
