@@ -276,7 +276,7 @@ def fetch_wiki_summary(page, length):
     return summary
 
 def generate_user_id(user):
-    output =  hashlib.sha256(user).hexdigest()[:12]
+    output =  hashlib.sha256(user.encode("utf-8")).hexdigest()[:12]
     return output
 
 ## Backend Start
