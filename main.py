@@ -49,7 +49,6 @@ def ping():
 @scratch_client.request
 def fetch_weather(city):
     print("Weather request recieved successfully!")
-    print(f"Sent by: {scratch_client.get_requester()}")
     print("Fetching weather for " + city)
     weather = get_weather(city)
     print("Successfully fetched weather for " + city )
@@ -58,7 +57,6 @@ def fetch_weather(city):
 @turbowarp_client.request
 def fetch_weather(city):
     print("Weather request recieved successfully!")
-    print(f"Sent by: {turbowarp_client.get_requester()}")
     print("Fetching weather for " + city)
     weather = get_weather(city)
     print("Successfully fetched weather for " + city )
@@ -262,6 +260,7 @@ def check_verification(username):
 @scratch_client.request
 def fetch_wiki_summary(page, length):
     print("Wiki summary request received successfully!")
+    print(f"Sent by: {scratch_client.get_requester()}")
     summary = get_wiki(page, sentences=length)
     print("Successfully fetched wiki summary for " + page)
     return summary
@@ -269,6 +268,7 @@ def fetch_wiki_summary(page, length):
 @turbowarp_client.request
 def fetch_wiki_summary(page, length):
     print("Wiki summary request received successfully!")
+    print(f"Sent by: {turbowarp_client.get_requester()}")
     summary = get_wiki(page, sentences=length)
     print("Successfully fetched wiki summary for " + page)
     return summary
