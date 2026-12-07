@@ -276,6 +276,9 @@ def fetch_wiki_summary(page, length):
     return summary
 
 def generate_user_id(user):
+    if user is None:
+        return "Unknown"
+
     return hashlib.sha256(user.encode("utf-8")).hexdigest()[:12]
 
 ## Backend Start
